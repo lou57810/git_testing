@@ -23,11 +23,9 @@ from authentication.views import signup_page, login_page, logout_user
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('signup/', signup_page, name='signup'),
-    path('', login_page, name='login'),
-    path('signup/', signup_page, name='signup'),
+    path('authentication/', include('authentication.urls')),
     path('rpg/', include('rpg.urls')),
-    path('logout/', logout_user, name='logout'),
+
 ]
 
 if settings.DEBUG:

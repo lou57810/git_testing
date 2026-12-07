@@ -11,17 +11,11 @@ class LoginForm(forms.Form):
 
 
 class SignupForm(UserCreationForm):
-    class Meta(UserCreationForm.Meta):
+    class Meta:
         model = get_user_model()
-        fields = ('username', 'email', 'first_name', 'last_name', 'role')
+        fields = ('username', 'email', 'first_name', 'last_name')  # , 'role')
 
 
-def login_page(request):
-    form = forms.LoginForm()
-    if request.method == 'POST':
-        form = forms.LoginForm(request.POST)
-        if form.is_valid():
-            pass
-    return render(request, 'authentication/login.html', context={'form': form})
+
 
 
