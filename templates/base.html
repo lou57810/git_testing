@@ -1,9 +1,87 @@
-<html>
+<!DOCTYPE html>
+<html lang="fr">
+    {% load static %}
+<!--    {\% load user_extras %}-->
+
     <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>git_testing</title>
+
+        <!-- jQuery -->
+        <script src="{% static 'vendor/jquery/jquery-3.7.1.min.js' %}"></script>
+
+        <!-- bootstrap -->
+        <link rel="stylesheet" href="{% static 'vendor/bootstrap/bootstrap.min.css' %}">
+        <script src="{% static 'vendor/bootstrap/bootstrap.bundle.min.js' %}"></script>
+
+        <!-- Handsontable -->
+        <link rel="stylesheet" href="{% static 'vendor/handsontable/handsontable.full.min.css' %}">
+        <script src="{% static 'vendor/handsontable/handsontable.full.min.js' %}"></script>
+
+        <!-- css -->
+        <link rel="stylesheet" href="{% static 'css/base.css' %}">
+
+        <link rel="shortcut icon" href="{% static 'favicon.ico' %}">
     </head>
-    <body>
-        <h1>GitTesting</h1>
-        {% block content %}{% endblock content %}
+
+    <!-- --------------------- Fin en-tête ----------------------->
+    <body class='snippet-body'>
+        <header class="py-4">
+            <nav class="navbar navbar-expand-xxl fixed-top navbar-dark bg-dark">
+                <div class="container">
+                    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                      {% block navigation %}
+                      {% endblock %}
+                    </div>
+                </div>
+            </nav>
+         </header>
+        <main>
+            {% block content %}{% endblock content %}
+
+        </main>
+
+        
+        <footer class="border-top bg-secondary">
+            <div class="container py-5">
+                <div class="row gy-4 align-items-center">
+                    <div class="col-12 col-md-4">
+                        <a class="navbar-brand text-dark text-uppercase fw-bold" href="#">
+<!--                            <span class="bg-primary bg-gradient p-1 rounded-3 text-light">COMPTAPY</span>{\{ entreprise_name }} <br>Mail : {\{ user }}-->
+                        </a>
+                    </div>
+                    <div class="col-12 col-md-4 text-md-center">
+                        <ul class="list-unstyled mb-0">
+                            <li>
+                                <a href="#" class="text-decoration-none text-light">Mentions légales</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-12 col-md-4 text-md-end">
+                        <ul class="list-inline mb-0">
+                            <li class="list-inline-item">
+                                <a href="#" class="text-decoration-none text-dark"><i class="fab fa-linkedin fa-2x"></i></a>
+                            </li>
+                            <li class="list-inline-item">
+                                <a href="#" class="text-decoration-none text-dark"><i class="fab fa-instagram-square fa-2x"></i></a>
+                            </li>
+                            <li class="list-inline-item">
+                                <a href="#" class="text-decoration-none text-dark"><i
+                                       class="fab fa-twitter-square fa-2x"></i></a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+    </footer>
+        <script type='text/javascript'></script>
+
     </body>
 </html>
+
+
+
+
+
+

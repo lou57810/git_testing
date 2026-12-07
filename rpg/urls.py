@@ -8,7 +8,7 @@ from authentication.views import signup_page
 
 urlpatterns = [
     # path("", home_redirect, name="home"),
-    path("home/", home, name="home"),
+    path("", home, name="home"),
     path('signup/', signup_page, name='signup'),
 ]
 

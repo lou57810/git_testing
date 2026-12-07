@@ -1,0 +1,46 @@
+{# base_gerant.html #}
+{% extends "base.html" %}
+
+<h1>
+entreprise_id={{ entreprise_id }}
+exercice={{ exercice }}
+</h1>
+{% block navigation %}
+    <a class="navbar-brand text-white fs-2" href="{% url 'home' %}"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+          <ul class="navbar-nav dropdown">
+            <li class="nav-item dropdown">
+                <a href="{% url 'home' %}" class="nav-link text-light px-3">Accueil</a>
+            </li>
+<!--              {\% if not user.is_authenticated %}-->
+                  <li class="nav-item">
+                      <a href="{% url 'signup' %}" class="nav-link text-light px-3">Sign_up</a>
+                  </li>
+<!--                {\% endif %}-->
+                <li class="nav-item">
+                      <a href="{% url 'login' %}" class="nav-link text-light px-3">Sign_in</a>
+                  </li>
+
+
+
+                <li class="nav-item">
+                  <a href="{% url 'logout' %}" class="nav-link text-light px-3">Sign_out</a>
+                </li>
+          </ul>
+
+          <!--<div style="background:yellow; padding:5px;">
+              entreprise_id={\{ entreprise_id }}
+              |
+              exercice_id={\{ exercice_id }}
+              |
+              entreprise={\{ entreprise }}
+              |
+              exercice={\{ exercice }}
+          </div>
+          -->
+
+{% endblock %}
+
+
