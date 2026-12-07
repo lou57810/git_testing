@@ -1,0 +1,14 @@
+{% extends "base_joueur.html" %}
+
+{% block content %}
+    <p>Nouveau personnage</p>
+      <form method="post">
+        {% csrf_token %} {{ form.as_p }}
+
+          <div class="text-center mt-4">
+              <button type="submit" class="btn btn-primary px-4">
+                  Créer le compte
+              </button>
+          </div>
+      </form>
+{% endblock content %}

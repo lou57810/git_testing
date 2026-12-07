@@ -1,0 +1,10 @@
+{% extends "base_joueur.html" %}
+
+{% block content %}
+    <p>Liste Personnages</p>
+      {% for personnage in personnages %}
+      {{ personnage.name }} ({{ personnage.classe }}) - Niveau {{ personnage.niveau }} - Force {{ personnage.force }} - Intelligence {{ personnage.intelligence }}
+      {% empty %}
+      Aucun personnage créé.
+      {% endfor %}
+{% endblock content %}

@@ -1,10 +1,6 @@
-{# base_gerant.html #}
+{# base_joueur.html #}
 {% extends "base.html" %}
 
-<h1>
-entreprise_id={{ entreprise_id }}
-exercice={{ exercice }}
-</h1>
 {% block navigation %}
     <a class="navbar-brand text-white fs-2" href="{% url 'home' %}"></a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
@@ -13,6 +9,9 @@ exercice={{ exercice }}
           <ul class="navbar-nav dropdown">
             <li class="nav-item dropdown">
                 <a href="{% url 'home' %}" class="nav-link text-light px-3">Accueil</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a href="{% url 'create-personnage' %}" class="nav-link text-light px-3">Créer un personnage</a>
             </li>
 <!--              {\% if not user.is_authenticated %}-->
                   <li class="nav-item">
