@@ -1,0 +1,37 @@
+{% extends "base_joueur.html" %}
+
+{% block content %}
+<h3>Page du combat</h3>
+
+<form method="post">
+    {% csrf_token %}
+
+    <p>
+        <label>Attaquant :</label>
+        <select name="attaquant">
+            {% for personnage in personnages %}
+                <option value="{{ personnage.id }}">
+                    {{ personnage.name }}
+                </option>
+            {% endfor %}
+        </select>
+    </p>
+
+    <p>
+        <label>Cible :</label>
+        <select name="cible">
+            {% for personnage in personnages %}
+                <option value="{{ personnage.id }}">
+                    {{ personnage.name }}
+                </option>
+            {% endfor %}
+        </select>
+    </p>
+
+    <button type="submit">
+        Attaquer
+    </button>
+</form>
+
+
+{% endblock content %}

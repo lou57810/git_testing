@@ -3,7 +3,7 @@
 {% block content %}
     <p>Liste Personnages</p>
       {% for personnage in personnages %}
-      {{ personnage.name }} ({{ personnage.classe }}) - Niveau {{ personnage.niveau }} - Force {{ personnage.force }} - Intelligence {{ personnage.intelligence }}
+      <p>{{ personnage.name }} ({{ personnage.classe }}) - Niveau {{ personnage.niveau }} - Force {{ personnage.force }} - Points de vie {{ personnage.points_de_vie }} - Intelligence {{ personnage.intelligence }}</p>
       {% empty %}
       Aucun personnage créé.
       {% endfor %}

@@ -11,7 +11,13 @@
                 <a href="{% url 'home' %}" class="nav-link text-light px-3">Accueil</a>
             </li>
             <li class="nav-item dropdown">
+              <a href="{% url 'liste-personnage' %}" class="nav-link text-light px-3">Liste des personnages</a>
+            </li>
+            <li class="nav-item dropdown">
               <a href="{% url 'create-personnage' %}" class="nav-link text-light px-3">Créer un personnage</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a href="{% url 'page-combat' %}" class="nav-link text-light px-3">Combat</a>
             </li>
 <!--              {\% if not user.is_authenticated %}-->
                   <li class="nav-item">
