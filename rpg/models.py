@@ -15,8 +15,4 @@ class Personnage(models.Model):
         return f"{self.name} - {self.classe} - {self.niveau} - {self.points_de_vie} - {self.force} - {self.intelligence}"
 
 
-"""
-class Arme(models.Model):
-    name = models.CharField(max_length=100)
-    degats = models.PositiveIntegerField()
-"""
+
