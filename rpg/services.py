@@ -2,6 +2,9 @@ def attaquer(attacker, defender):
 
     degats = attacker.force
     print('degats:', degats)
+    
+    if attacker.arme:
+        degats += attacker.arme.degats
 
     defender.points_de_vie -= degats
 
